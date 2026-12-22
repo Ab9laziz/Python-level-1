@@ -1,0 +1,2 @@
+s='django'
+print(s)
